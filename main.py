@@ -13,6 +13,9 @@ SENTENCE = (
     "one day away and skipping a day feels like losing ground."
 )
 
+# The gate requires one sentence of 1-199 characters: refuse to write anything else.
+assert "\n" not in SENTENCE and 1 <= len(SENTENCE) <= 199, "entry sentence must be a single line of 1-199 characters"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
